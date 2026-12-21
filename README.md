@@ -24,7 +24,9 @@ https://areednehvi.github.io/
 
 When an app is published, replace its "coming soon" text on the home page with the store link.
 
-All pages share `assets/style.css` (light and dark mode, phone-friendly).
+All pages share `assets/style.css` (BeyondAI navy/blue brand, phone-friendly, system fonts, no external requests).
+Header and footer markup is repeated in each page; when you add an app, also add it to the footer "Privacy" list.
+Images for the home page live in `assets/img/` (WebP, resized from the store graphics).
 
 ## Newsletter sign-up
 
