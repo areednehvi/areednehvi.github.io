@@ -8,8 +8,7 @@ https://areednehvi.github.io/
 | All apps | https://areednehvi.github.io/ |
 | BotCraft privacy policy | https://areednehvi.github.io/botcraft/privacy/ |
 | Shadow Detective privacy policy | https://areednehvi.github.io/shadowdetective/privacy/ |
-| Website and newsletter privacy policy | https://areednehvi.github.io/privacy/ |
-| Newsletter "check your inbox" page | https://areednehvi.github.io/subscribed/ |
+| Website privacy policy | https://areednehvi.github.io/privacy/ |
 
 ## Adding a new app
 
@@ -28,8 +27,7 @@ All pages share `assets/style.css` (BeyondAI navy/blue brand, phone-friendly, sy
 Header and footer markup is repeated in each page; when you add an app, also add it to the footer "Privacy" list.
 Images for the home page live in `assets/img/` (WebP, resized from the store graphics).
 
-## Newsletter sign-up
+## Email sign-up
 
-The home page has an opt-in sign-up form for parents (Brevo, double opt-in). Its `action` URL is set in
-`index.html` (search for `REPLACE-WITH-BREVO-FORM-URL`). Subscriber handling is described in `privacy/index.html`.
-The email tooling lives in the separate BeyondAIMarketing project.
+There is currently no email sign-up on this site. The email tooling lives in the separate BeyondAIMarketing
+project; if a sign-up is ever added back, update `privacy/index.html` first.

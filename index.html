@@ -30,7 +30,6 @@
     <a class="brand" href="./" aria-label="BeyondAI home"><img src="./assets/img/logo-192.png" width="38" height="38" alt=""><span>Beyond<b>AI</b></span></a>
     <nav class="nav-links" aria-label="Main">
       <a href="./#apps">Apps</a><a href="./#approach">Approach</a><a href="./#about">About</a>
-      <a class="btn btn-small" href="./#updates">Get updates</a>
     </nav>
   </div>
 </header>
@@ -44,7 +43,6 @@
         <p class="lead">BeyondAI is an independent app studio. We make calm, polished games that respect your time and your family's privacy: no ads, no tracking, and they work without an internet connection.</p>
         <div class="cta">
           <a class="btn" href="#apps">Explore our apps</a>
-          <a class="btn btn-ghost" href="#updates">Get updates</a>
         </div>
         <ul class="proof">
           <li>No ads</li>
@@ -195,44 +193,13 @@
     </div>
   </section>
 
-  <section class="updates" id="updates" aria-labelledby="signup-title">
-    <div class="wrap signup">
-      <div>
-        <p class="kicker" style="color:var(--cyan)">Newsletter for parents</p>
-        <h2 id="signup-title">Be first to hear about new games</h2>
-        <p>New releases, updates and the occasional request for feedback: a few emails a year at most. This sign-up is for <strong>parents and other adults (18+)</strong> only. Children should not enter their email address.</p>
-        <p class="fine">We use a confirmation email (double opt-in), never share your address, and the apps themselves never collect any information. See the <a href="privacy/">privacy policy</a>.</p>
-      </div>
-      <!-- SETUP: replace the action below with the form URL from Brevo (see the BeyondAIMarketing README, step 2).
-           Until then the form shows "opens soon" instead of submitting. -->
-      <form id="signup-form" class="signup-form" method="post"
-            action="https://REPLACE-WITH-BREVO-FORM-URL.invalid/" target="_self">
-        <label class="field" for="signup-email">Your email address (adult)</label>
-        <div class="signup-row">
-          <input id="signup-email" type="email" name="EMAIL" required autocomplete="email" inputmode="email" placeholder="you@example.com">
-          <button class="btn" type="submit">Subscribe</button>
-        </div>
-        <!-- spam trap: real people never see or fill this -->
-        <input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <input type="hidden" name="locale" value="en">
-        <input type="hidden" name="html_type" value="simple">
-        <label class="consent">
-          <input type="checkbox" id="signup-consent" required>
-          <span>I am a parent or adult aged 18 or over, and I agree to receive occasional emails about BeyondAI apps. I can unsubscribe at any time. See the <a href="privacy/">privacy policy</a>.</span>
-        </label>
-        <p id="signup-note" class="signup-note" role="status" hidden>Sign-up opens soon. Please check back later.</p>
-      </form>
-    </div>
-  </section>
-
   <section id="contact" aria-labelledby="contact-title">
     <div class="wrap">
       <div class="contact-box">
         <div>
           <h2 id="contact-title">Questions or feedback?</h2>
-          <p>Reply to any newsletter email, or use the developer contact on our Google Play pages. We read everything.</p>
+          <p>Use the developer contact on any of our Google Play pages. We read everything.</p>
         </div>
-        <a class="btn btn-dark" href="#updates">Join the newsletter</a>
       </div>
     </div>
   </section>
@@ -253,20 +220,12 @@
           <li><a href="botcraft/privacy/">BotCraft</a></li>
           <li><a href="underworldx/privacy/">Underworld X</a></li>
           <li><a href="thelastpatient/privacy/">The Last Patient</a></li>
-          <li><a href="privacy/">Website &amp; newsletter</a></li>
+          <li><a href="privacy/">Website</a></li>
         </ul>
       </div>
     </div>
     <div class="foot-bottom"><span>© 2026 BeyondAI. All rights reserved.</span><span>Google Play is a trademark of Google LLC.</span></div>
   </div>
 </footer>
-<script>
-  document.getElementById("signup-form").addEventListener("submit", function (e) {
-    if (this.getAttribute("action").indexOf("REPLACE-WITH-BREVO-FORM-URL") !== -1) {
-      e.preventDefault();
-      document.getElementById("signup-note").hidden = false;
-    }
-  });
-</script>
 </body>
 </html>
