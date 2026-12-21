@@ -68,6 +68,27 @@ a:hover { text-decoration: underline; }
 .links { display: flex; flex-wrap: wrap; gap: 14px; font-weight: 600; font-size: 15px; }
 .soon { color: var(--muted); font-weight: 500; }
 
+/* Newsletter sign-up */
+.signup { background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); padding: 24px; margin: 28px 0; }
+.signup h2 { margin: 0 0 6px; font-size: 22px; }
+.signup p { margin: 6px 0 12px; color: var(--muted); }
+.signup label { display: block; font-weight: 600; font-size: 15px; margin-bottom: 6px; }
+.signup-row { display: flex; gap: 10px; flex-wrap: wrap; }
+.signup input[type="email"] {
+  flex: 1 1 220px; min-width: 0; font: inherit; padding: 11px 14px; color: var(--text);
+  background: var(--bg); border: 1px solid var(--line); border-radius: 12px;
+}
+.signup button {
+  font: inherit; font-weight: 700; padding: 11px 22px; border: 0; border-radius: 12px;
+  background: var(--accent); color: #fff; cursor: pointer;
+}
+.signup button:hover { filter: brightness(1.08); }
+.signup .consent { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; font-size: 14px; color: var(--muted); margin-top: 14px; }
+.signup .consent input { margin-top: 4px; flex: none; }
+.signup .fine, .signup-note { font-size: 13px; }
+.signup-note { color: var(--accent) !important; font-weight: 600; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+
 /* Policy pages */
 .doc { background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); padding: 32px clamp(20px, 5vw, 44px); margin: 16px 0 28px; }
 .doc-head { display: flex; gap: 16px; align-items: center; margin-bottom: 8px; }

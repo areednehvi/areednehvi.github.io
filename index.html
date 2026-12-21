@@ -16,7 +16,7 @@
 <main class="wrap">
   <section class="hero">
     <h1>Apps by Arif Nazir</h1>
-    <p>Friendly, safe apps made with care. No ads, no tracking.</p>
+    <p>Friendly, safe apps made with care. No ads and no tracking in the apps.</p>
   </section>
 
   <h2 class="section-title">Apps</h2>
@@ -89,10 +89,48 @@
       </div>
     </article>
   </div>
+
+  <section class="signup" id="parents-updates" aria-labelledby="signup-title">
+    <h2 id="signup-title">Updates for parents</h2>
+    <p>New games, updates and the odd request for feedback, a few emails a year at most. This sign-up is
+    for <strong>parents and other adults (18+)</strong> only. Children should not enter their email address.</p>
+    <!-- SETUP: replace the action below with the form URL from Brevo (see the BeyondAIMarketing README, step 2).
+         Until then the form shows "opens soon" instead of submitting. -->
+    <form id="signup-form" class="signup-form" method="post"
+          action="https://REPLACE-WITH-BREVO-FORM-URL.invalid/" target="_self">
+      <label for="signup-email">Your email address (adult)</label>
+      <div class="signup-row">
+        <input id="signup-email" type="email" name="EMAIL" required autocomplete="email"
+               inputmode="email" placeholder="you@example.com">
+        <button type="submit">Subscribe</button>
+      </div>
+      <!-- spam trap: real people never see or fill this -->
+      <input type="text" name="email_address_check" value="" class="hp" tabindex="-1"
+             autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en">
+      <input type="hidden" name="html_type" value="simple">
+      <label class="consent">
+        <input type="checkbox" id="signup-consent" required>
+        <span>I am a parent or adult aged 18 or over, and I agree to receive occasional emails about BeyondAI
+        apps. I can unsubscribe at any time. See the <a href="privacy/">privacy policy</a>.</span>
+      </label>
+      <p id="signup-note" class="signup-note" role="status" hidden>Sign-up opens soon. Please check back later.</p>
+    </form>
+    <p class="fine">We use a confirmation email (double opt-in), never share your address, and the apps
+    themselves never collect any information.</p>
+  </section>
+  <script>
+    document.getElementById("signup-form").addEventListener("submit", function (e) {
+      if (this.getAttribute("action").indexOf("REPLACE-WITH-BREVO-FORM-URL") !== -1) {
+        e.preventDefault();
+        document.getElementById("signup-note").hidden = false;
+      }
+    });
+  </script>
 </main>
 
 <footer class="site-footer">
-  <div class="wrap">© 2026 Arif Nazir</div>
+  <div class="wrap">© 2026 Arif Nazir · <a href="privacy/">Website &amp; newsletter privacy</a></div>
 </footer>
 </body>
 </html>

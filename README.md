@@ -8,6 +8,8 @@ https://areednehvi.github.io/
 | All apps | https://areednehvi.github.io/ |
 | BotCraft privacy policy | https://areednehvi.github.io/botcraft/privacy/ |
 | Shadow Detective privacy policy | https://areednehvi.github.io/shadowdetective/privacy/ |
+| Website and newsletter privacy policy | https://areednehvi.github.io/privacy/ |
+| Newsletter "check your inbox" page | https://areednehvi.github.io/subscribed/ |
 
 ## Adding a new app
 
@@ -23,3 +25,9 @@ https://areednehvi.github.io/
 When an app is published, replace its "coming soon" text on the home page with the store link.
 
 All pages share `assets/style.css` (light and dark mode, phone-friendly).
+
+## Newsletter sign-up
+
+The home page has an opt-in sign-up form for parents (Brevo, double opt-in). Its `action` URL is set in
+`index.html` (search for `REPLACE-WITH-BREVO-FORM-URL`). Subscriber handling is described in `privacy/index.html`.
+The email tooling lives in the separate BeyondAIMarketing project.
