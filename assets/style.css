@@ -105,6 +105,7 @@ section { padding: 84px 0; }
 .mature .sec-head h2 { color: #fff; }
 .mature .sec-head p { color: var(--on-navy-muted); }
 .mature .kicker { color: var(--cyan); }
+.mature .app-feature { color: var(--ink); }
 .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
 .game-card { background: rgba(255, 255, 255, .05); border: 1px solid rgba(255, 255, 255, .12); border-radius: 20px; padding: 28px; display: flex; gap: 20px; }
 .game-card > img { width: 88px; height: 88px; border-radius: 20px; flex: none; }
