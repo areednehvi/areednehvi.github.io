@@ -7,7 +7,8 @@ https://areednehvi.github.io/
 | --- | --- |
 | All apps | https://areednehvi.github.io/ |
 | BotCraft privacy policy | https://areednehvi.github.io/botcraft/privacy/ |
-| Shadow Detective privacy policy | https://areednehvi.github.io/shadowdetective/privacy/ |
+| Hootective privacy policy | https://areednehvi.github.io/shadowdetective/privacy/ |
+| Hootective: delete a leaderboard account | https://areednehvi.github.io/shadowdetective/delete-account/ |
 | Underworld X privacy policy | https://areednehvi.github.io/underworldx/privacy/ |
 | Website privacy policy | https://areednehvi.github.io/privacy/ |
 
