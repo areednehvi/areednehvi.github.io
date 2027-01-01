@@ -98,6 +98,7 @@ section { padding: 84px 0; }
 .shots-label { margin: 18px 36px 12px; color: var(--muted); font-size: 13px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
 .shots { display: flex; gap: 14px; overflow-x: auto; padding: 4px 36px 10px; scroll-snap-type: x mandatory; scrollbar-width: thin; }
 .shots figure { margin: 0; flex: 0 0 min(320px, 78%); scroll-snap-align: start; }
+.shots-tall figure { flex-basis: min(220px, 62%); }
 .shots img { border-radius: 12px; border: 1px solid var(--line); background: #eef2fa; width: 100%; }
 
 /* Mature games */
