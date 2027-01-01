@@ -9,7 +9,7 @@ https://areednehvi.github.io/
 | BotCraft privacy policy | https://areednehvi.github.io/botcraft/privacy/ |
 | Hootective privacy policy | https://areednehvi.github.io/hootective/privacy/ |
 | Hootective: delete a leaderboard account | https://areednehvi.github.io/hootective/delete-account/ |
-| Street Stories privacy policy | https://areednehvi.github.io/streetstories/privacy/ |
+| Street Tales privacy policy | https://areednehvi.github.io/streettales/privacy/ |
 | Underworld X privacy policy | https://areednehvi.github.io/underworldx/privacy/ |
 | Website privacy policy | https://areednehvi.github.io/privacy/ |
 
